@@ -1,3 +1,11 @@
+
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "dashboard-ui",
+      "description": "A modern SaaS dashboard UI with charts and KPIs.",
+      "imageUrl": "https://picsum.photos/seed/dashboard-ui/1200/700",
+      "imageHint": "dashboard ui"
+    }
+  ]
 }
